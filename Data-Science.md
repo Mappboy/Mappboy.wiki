@@ -5,11 +5,12 @@
 Here's my full workflow
 ```shell
 # Create virtualenv
-pyenv virtualenv 3.9.1 <name_of_env>
+# As at 23-01-2021 Python 3.9 is failing with llvm issues https://github.com/numba/llvmlite/issues/669
+pyenv virtualenv 3.8.3 <name_of_env>
 pyenv activate <name_of_env>
 
-pip install Cython
-pip install numexpr bottleneck
-pip install pyviz holoviews bokeh
-
+pip install poetry
+# Run usual poetry setup
+poetry init
+poetry add Cython numexpr bottleneckpyviz holoviews bokeh pytest black jupyter
 ```
