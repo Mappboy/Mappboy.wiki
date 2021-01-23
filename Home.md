@@ -7,4 +7,4 @@ This is an effort to replicate some of that knowledge along the way.
 ## Topics
 
 ### Python
-  - [Data Science](data_science.md)
+  - [[Data Science|Data Science]]
