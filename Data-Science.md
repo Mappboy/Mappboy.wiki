@@ -12,5 +12,5 @@ pyenv activate <name_of_env>
 pip install poetry
 # Run usual poetry setup
 poetry init
-poetry add Cython numexpr bottleneckpyviz holoviews bokeh pytest black jupyter
+poetry add Cython numexpr bottleneckpyviz holoviews[all] bokeh pytest black jupyter
 ```
